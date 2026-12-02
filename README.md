@@ -56,6 +56,7 @@ surname+postcode lookup this integration deliberately does not use (see
 CLAUDE.md). A parcel waiting at a Coop Pick-up point still reports
 `at_pickup_point`; only the pickup location's address is unavailable.
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (recommended)
@@ -70,6 +71,7 @@ Or click the button below to open it directly in the Marketplace:
 ### Manual
 
 Copy `custom_components/quickpac` into your `config/custom_components/` folder and restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
